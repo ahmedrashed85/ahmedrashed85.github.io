@@ -206,7 +206,18 @@ html[data-lang="ar"]{background:var(--bg)}
 .lang-switch button.on{background:var(--accent);color:#04231D}
 .lang-switch button:hover{color:var(--ink)}
 .lang-switch button.on:hover{color:#04231D}
-@media(max-width:540px){.nav-name{display:none}.nav-in{gap:10px}}
+@media(max-width:879px){
+  .nav-in{height:auto;flex-wrap:wrap;row-gap:6px;padding-top:8px;padding-bottom:8px;gap:10px}
+  .nav-name{display:block;font-size:.9rem}
+  .nav-links{display:flex;order:3;flex:1 0 100%;margin:0;gap:13px;justify-content:space-between;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+  .nav-links::-webkit-scrollbar{display:none}
+  .nav-links a{white-space:nowrap;font-size:.76rem;color:var(--ink-2)}
+  .lang-switch{margin-inline-start:auto}
+  .nav .btn{margin-inline-start:0;padding:8px 13px;font-size:.84rem}
+}
+section{scroll-margin-top:104px}
+@media(min-width:880px){section{scroll-margin-top:80px}}
+
 :focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:6px}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 </style>
